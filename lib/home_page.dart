@@ -29,11 +29,12 @@ class _HomePageState extends State<HomePage> {
         backgroundColor: Colors.deepPurple,
         foregroundColor: Colors.white,
       ),
-      body: Column(
-        children: [
-          Padding(
-            padding: EdgeInsetsGeometry.all(8),
-            child: Form(
+      body: Padding(
+        padding: const EdgeInsets.all(8.0),
+        child: Column(
+          spacing: 8.0,
+          children: [
+            Form(
               child: TextFormField(
                 decoration: InputDecoration(
                   border: OutlineInputBorder(),
@@ -42,8 +43,17 @@ class _HomePageState extends State<HomePage> {
                 ),
               ),
             ),
-          ),
-        ],
+
+            Container(
+              height: 40,
+              width: double.infinity,
+              color: Colors.deepPurple,
+              child: Center(
+                child: Text('Adicionar', style: TextStyle(color: Colors.white)),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
